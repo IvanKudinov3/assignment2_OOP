@@ -16,7 +16,7 @@ public class CarView extends JFrame {
     // The controller member
     CarController carC;
 
-    DrawPanel drawPanel;
+    private DrawPanel drawPanel;
 
     JPanel controlPanel = new JPanel();
 
@@ -41,6 +41,10 @@ public class CarView extends JFrame {
     public CarView(String rename, CarController cc) {
         this.carC = cc;
         initComponents(rename);
+    }
+
+    public void updateView() {
+        drawPanel.repaint();
     }
 
     // Sets everything in place and fits everything
