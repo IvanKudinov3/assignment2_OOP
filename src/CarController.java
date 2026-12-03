@@ -33,47 +33,8 @@ public class CarController {
 
             for (Car car : cars) {
                 car.move();
-                int x = (int) Math.round(car.getPosition().getX());
-                int y = (int) Math.round(car.getPosition().getY());
-
-                if (x >= 700 && car.getDirection() == Direction.EAST) {
-                    car.stopEngine();
-                    car.turnRight();
-                    car.turnRight();
-                    car.getPosition().setLocation(700, car.getPosition().getY());
-                    car.startEngine();
-                }
-
-                if (x <= 0 && car.getDirection() == Direction.WEST) {
-                    car.stopEngine();
-                    car.turnLeft();
-                    car.turnLeft();
-                    car.getPosition().setLocation(0, car.getPosition().getY());
-                    car.startEngine();
-                }
-
-                if (y <= 0 && car.getDirection() == Direction.SOUTH) {
-                    car.stopEngine();
-                    car.turnRight();
-                    car.turnRight();
-                    car.getPosition().setLocation(car.getPosition().getX(),0);
-                    car.startEngine();
-                }
-
-                if (y >= 500 && car.getDirection() == Direction.NORTH) {
-                    car.stopEngine();
-                    car.turnLeft();
-                    car.turnLeft();
-                    car.getPosition().setLocation(car.getPosition().getX(), 500);
-                    car.startEngine();
-                }
-
-
-
-
-                frame.drawPanel.repaint();
+                frame.updateView();
             }
-
         }
     }
 

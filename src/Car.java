@@ -104,6 +104,45 @@ public abstract class Car implements Movable {
         }  else if (direction == Direction.WEST) {
             position.x -= currentSpeed;
         }
+        checkForWall();
+    }
+
+    private void checkForWall() {
+        int x = (int) Math.round(getPosition().getX());
+        int y = (int) Math.round(getPosition().getY());
+
+        if (x >= 700 && getDirection() == Direction.EAST) {
+            stopEngine();
+            turnRight();
+            turnRight();
+            getPosition().setLocation(700, getPosition().getY());
+            startEngine();
+        }
+
+        if (x <= 0 && getDirection() == Direction.WEST) {
+            stopEngine();
+            turnLeft();
+            turnLeft();
+            getPosition().setLocation(0, getPosition().getY());
+            startEngine();
+        }
+
+        if (y <= 0 && getDirection() == Direction.SOUTH) {
+            stopEngine();
+            turnRight();
+            turnRight();
+            getPosition().setLocation(getPosition().getX(),0);
+            startEngine();
+        }
+
+        if (y >= 500 && getDirection() == Direction.NORTH) {
+            stopEngine();
+            turnLeft();
+            turnLeft();
+            getPosition().setLocation(getPosition().getX(), 500);
+            startEngine();
+        }
+
     }
 
     @Override
