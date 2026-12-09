@@ -2,10 +2,13 @@ void main() {
     // Instance of this class
     CarController cc = new CarController();
 
-    // TODO uncomment, and adapt if necessary
-    cc.cars.add(new Volvo240());
+    // Initialization of CarFactory
+    CarFactory factory = new CarFactory();
 
-    Saab95 saab = new Saab95();
+    // TODO uncomment, and adapt if necessary
+    cc.cars.add(factory.createCar("Volvo240"));
+
+    Car saab = factory.createCar("Saab95");
     saab.setPosition(0, 150);
     cc.cars.add(saab);
 
