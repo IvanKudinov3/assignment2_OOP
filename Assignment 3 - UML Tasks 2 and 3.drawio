@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="xhUJIbbabXjmeBpnlK7J-1" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;font&gt;&lt;b style=&quot;&quot;&gt;Car&lt;/b&gt;&lt;br&gt;{abstract}&lt;/font&gt;" vertex="1">
-          <mxGeometry height="341" width="170" x="658.5" y="55" as="geometry" />
+          <mxGeometry height="355" width="170" x="658.5" y="55" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-3" parent="xhUJIbbabXjmeBpnlK7J-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;- currentSpeed: double&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;-enginePower: double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;- modelName: String&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;- x: double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;- y: double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;- direction: Direction&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="88" width="170" y="36" as="geometry" />
@@ -13,8 +13,8 @@
         <mxCell id="xhUJIbbabXjmeBpnlK7J-6" parent="xhUJIbbabXjmeBpnlK7J-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="170" y="124" as="geometry" />
         </mxCell>
-        <mxCell id="xhUJIbbabXjmeBpnlK7J-8" parent="xhUJIbbabXjmeBpnlK7J-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;+ gas(amount:double): void&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ brake(amount: double): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ move(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ turnLeft(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ turnRight(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ startEngine(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ stopEngine(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ reverseDirection(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ setPosition(x: double, y: double): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ getX(): double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ getY(): double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ getCurrentSpeed(): double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ getModelName(): String&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;&lt;i style=&quot;&quot;&gt;+ speedFactor(): double&lt;/i&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="209" width="170" y="132" as="geometry" />
+        <mxCell id="xhUJIbbabXjmeBpnlK7J-8" parent="xhUJIbbabXjmeBpnlK7J-1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;+ gas(amount:double): void&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ brake(amount: double): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ move(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ turnLeft(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ turnRight(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ startEngine(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ stopEngine(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ reverseDirection(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ setPosition(x: double, y: double): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ getX(): double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ getY(): double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ getCurrentSpeed(): double&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;+ getModelName(): String&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;&lt;i style=&quot;&quot;&gt;+ speedFactor(): double&lt;/i&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;&lt;i style=&quot;&quot;&gt;+ &lt;/i&gt;getDirection(): Direction&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="223" width="170" y="132" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-9" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=55;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;br&gt;&lt;b&gt;Volvo240&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="130" width="160" x="498.5" y="501" as="geometry" />
@@ -49,44 +49,47 @@
         <mxCell id="xhUJIbbabXjmeBpnlK7J-30" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=35;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;b&gt;CarController&lt;/b&gt;" vertex="1">
           <mxGeometry height="235" width="242" x="609" y="-664" as="geometry" />
         </mxCell>
-        <mxCell id="xhUJIbbabXjmeBpnlK7J-32" parent="xhUJIbbabXjmeBpnlK7J-30" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font face=&quot;monospace&quot;&gt;- SimulationModel model&lt;/font&gt;" vertex="1">
+        <mxCell id="xhUJIbbabXjmeBpnlK7J-32" parent="xhUJIbbabXjmeBpnlK7J-30" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font face=&quot;monospace&quot;&gt;- model: SimulationModel&lt;/font&gt;" vertex="1">
           <mxGeometry height="20" width="242" y="35" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-35" parent="xhUJIbbabXjmeBpnlK7J-30" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="20" width="242" y="55" as="geometry" />
         </mxCell>
-        <mxCell id="xhUJIbbabXjmeBpnlK7J-44" parent="xhUJIbbabXjmeBpnlK7J-30" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;+ CarController(SimulationModel model)&lt;/div&gt;&lt;div&gt;~ gas(amount: int): void&lt;/div&gt;&lt;div&gt;~ brake(amount: double): void&lt;/div&gt;&lt;div&gt;~ turnLeft(): void&lt;/div&gt;&lt;div&gt;~ turnRight(): void&lt;/div&gt;&lt;div&gt;~ startAllCars(): void&lt;/div&gt;&lt;div&gt;~stopAllCars(): void&lt;/div&gt;&lt;div&gt;~setTurboOn(): void&lt;/div&gt;&lt;div&gt;~ setTurboOff(): void&lt;/div&gt;&lt;div&gt;~ addCar(): void&lt;/div&gt;&lt;div&gt;~ removeCar(): void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="xhUJIbbabXjmeBpnlK7J-44" parent="xhUJIbbabXjmeBpnlK7J-30" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;+ CarController(model: SimulationModel)&lt;/div&gt;&lt;div&gt;+ gas(amount: int): void&lt;/div&gt;&lt;div&gt;+ brake(amount: int): void&lt;/div&gt;&lt;div&gt;+ turnLeft(): void&lt;/div&gt;&lt;div&gt;+ turnRight(): void&lt;/div&gt;&lt;div&gt;+ startAllCars(): void&lt;/div&gt;&lt;div&gt;+ stopAllCars(): void&lt;/div&gt;&lt;div&gt;+ turboOn(): void&lt;/div&gt;&lt;div&gt;+ turboOff(): void&lt;/div&gt;&lt;div&gt;+ addCar(modelName: String): void&lt;/div&gt;&lt;div&gt;+ removeCar(): void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="242" y="75" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-46" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=55;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;br&gt;&lt;b&gt;CarView&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="138" width="163" x="1026" y="-667" as="geometry" />
+          <mxGeometry height="188" width="356" x="967" y="-717" as="geometry" />
         </mxCell>
-        <mxCell id="xhUJIbbabXjmeBpnlK7J-48" parent="xhUJIbbabXjmeBpnlK7J-46" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="- CarController carC&lt;div&gt;- DrawPane&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;l drawPanel&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="51" width="163" y="55" as="geometry" />
+        <mxCell id="xhUJIbbabXjmeBpnlK7J-48" parent="xhUJIbbabXjmeBpnlK7J-46" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="- carC: CarController&amp;nbsp;&lt;div&gt;- &lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;drawPanel: DrawPanel&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;~ addCarButton: JButton&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;~ removeCarButton: JButton&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="69" width="356" y="55" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-51" parent="xhUJIbbabXjmeBpnlK7J-46" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="32" width="163" y="106" as="geometry" />
+          <mxGeometry height="32" width="356" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="PHNxddzM09HPWLZtYpjX-1" parent="xhUJIbbabXjmeBpnlK7J-46" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;+ CarView(rename: String, cc: CarController, drawPanel: DrawPanel)&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- initComponents(title: String): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="32" width="356" y="156" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-56" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=31;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;div&gt;DrawPanel&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="135" width="250" x="1026" y="-477" as="geometry" />
+          <mxGeometry height="165" width="250" x="1026" y="-510" as="geometry" />
         </mxCell>
-        <mxCell id="xhUJIbbabXjmeBpnlK7J-60" parent="xhUJIbbabXjmeBpnlK7J-56" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;div&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;- SimulationModel model&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;- Map&amp;lt;String, BufferedImage&amp;gt; carImages&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="xhUJIbbabXjmeBpnlK7J-60" parent="xhUJIbbabXjmeBpnlK7J-56" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;div&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;- model: SimulationModel&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 8px;&quot;&gt;~ carImages: Map&amp;lt;String, BufferedImage&amp;gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="41" width="250" y="31" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-61" parent="xhUJIbbabXjmeBpnlK7J-56" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="41" width="250" y="72" as="geometry" />
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-90" parent="xhUJIbbabXjmeBpnlK7J-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;fontSize=16;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ onModelChanged(): void&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;# paintComponent(Graphics g): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="22" width="250" y="113" as="geometry" />
+        <mxCell id="uswLFm52rH1UTcurkBJ_-90" parent="xhUJIbbabXjmeBpnlK7J-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;fontSize=16;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ DrawPanel(x: int, y: int, model: SimulationModel)&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;+ update(): void&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;# paintComponent(g: Graphics): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="250" y="113" as="geometry" />
         </mxCell>
-        <mxCell id="xhUJIbbabXjmeBpnlK7J-75" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=55;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;br&gt;&lt;b&gt;CarApplication&lt;/b&gt;" vertex="1">
-          <mxGeometry height="83" width="140" x="692.5" y="-816" as="geometry" />
-        </mxCell>
-        <mxCell id="xhUJIbbabXjmeBpnlK7J-77" parent="xhUJIbbabXjmeBpnlK7J-75" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="20" width="140" y="55" as="geometry" />
+        <mxCell id="xhUJIbbabXjmeBpnlK7J-75" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;br&gt;&lt;b&gt;CarApplication&lt;/b&gt;" vertex="1">
+          <mxGeometry height="72" width="140" x="692.5" y="-816" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-80" parent="xhUJIbbabXjmeBpnlK7J-75" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="140" y="75" as="geometry" />
+          <mxGeometry height="8" width="140" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="xhUJIbbabXjmeBpnlK7J-77" parent="xhUJIbbabXjmeBpnlK7J-75" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;div&gt;~main(): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="140" y="52" as="geometry" />
         </mxCell>
         <mxCell id="xhUJIbbabXjmeBpnlK7J-88" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&amp;lt;&amp;lt;enum&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Direction&lt;/b&gt;" vertex="1">
           <mxGeometry height="110" width="140" x="221" y="71" as="geometry" />
@@ -109,29 +112,29 @@
         <mxCell id="eHZJaln2shHzNoPK0p0E-6" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=55;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;b&gt;TimerListener&lt;/b&gt;" vertex="1">
           <mxGeometry height="135" width="310" x="136" y="-521" as="geometry" />
         </mxCell>
-        <mxCell id="eHZJaln2shHzNoPK0p0E-8" parent="eHZJaln2shHzNoPK0p0E-6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="- SimulationModel model" vertex="1">
+        <mxCell id="eHZJaln2shHzNoPK0p0E-8" parent="eHZJaln2shHzNoPK0p0E-6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="- model: SimulationModel" vertex="1">
           <mxGeometry height="36" width="310" y="55" as="geometry" />
         </mxCell>
         <mxCell id="eHZJaln2shHzNoPK0p0E-11" parent="eHZJaln2shHzNoPK0p0E-6" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="310" y="91" as="geometry" />
         </mxCell>
-        <mxCell id="eHZJaln2shHzNoPK0p0E-13" parent="eHZJaln2shHzNoPK0p0E-6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="+ TimerListener(SimulationModel model)&lt;div&gt;+ actionPerformed(ActionEvent e): void&lt;/div&gt;" vertex="1">
+        <mxCell id="eHZJaln2shHzNoPK0p0E-13" parent="eHZJaln2shHzNoPK0p0E-6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="+ TimerListener(model: SimulationModel)&lt;div&gt;+ actionPerformed(e: ActionEvent): void&lt;/div&gt;" vertex="1">
           <mxGeometry height="36" width="310" y="99" as="geometry" />
         </mxCell>
         <mxCell id="eHZJaln2shHzNoPK0p0E-17" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;ActionListener&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ actionPerformed(e: ActionEvent): void&lt;br&gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="104" width="270" x="136" y="-667" as="geometry" />
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-5" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=55;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;br&gt;&lt;b&gt;SimulationModel&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="353" width="261" x="613" y="-368" as="geometry" />
+        <mxCell id="uswLFm52rH1UTcurkBJ_-5" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=35;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;br&gt;&lt;b&gt;SimulationModel&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="352" width="261" x="613" y="-368" as="geometry" />
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-7" parent="uswLFm52rH1UTcurkBJ_-5" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;- ArrayList&amp;lt;Car&amp;gt; cars&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- CollisionDetector collisionDetector&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- List&amp;lt;Observer&amp;gt; observs&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- CarFactory carFactory&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="67" width="261" y="55" as="geometry" />
+        <mxCell id="uswLFm52rH1UTcurkBJ_-7" parent="uswLFm52rH1UTcurkBJ_-5" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;- cars: ArrayList&amp;lt;Car&amp;gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;- collisionDetector: CollisionDetector&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;- observers: List&amp;lt;Observer&amp;gt;&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;- carFactory: CarFactory&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="63" width="261" y="35" as="geometry" />
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-10" parent="uswLFm52rH1UTcurkBJ_-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="261" y="122" as="geometry" />
+          <mxGeometry height="8" width="261" y="98" as="geometry" />
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-11" parent="uswLFm52rH1UTcurkBJ_-5" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;+ update (): void&lt;/font&gt;&lt;div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ gas(amount: int): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ brake(amount: double): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ turnLeft(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ turnRight(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ startAllCars(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ stopAllCars(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ setTurboOn(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ setTurboOff(): void&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ get Cars(): List &amp;lt;CarSnapshot&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ addObserver(Observer observer): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ removeObserver(Observer observer): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;- notifyObservers(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ addCars(String model): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ removeCar(): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="223" width="261" y="130" as="geometry" />
+        <mxCell id="uswLFm52rH1UTcurkBJ_-11" parent="uswLFm52rH1UTcurkBJ_-5" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+SimulationModel()&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ update (): void&lt;/font&gt;&lt;div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ gas(amount: int): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ brake(amount: double): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ turnLeft(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ turnRight(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ startAllCars(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ stopAllCars(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ setTurboOn(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ setTurboOff(): void&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ getCars(): List &amp;lt;CarSnapshot&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ addObserver(Observer observer): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ removeObserver(Observer observer): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;- notifyObservers(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ addCars(String model): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;+ removeCar(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;- handleWallCollision(collision: WallCollision): void&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="246" width="261" y="106" as="geometry" />
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-13" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=55;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;br&gt;&lt;b&gt;CollisionDetector&lt;/b&gt;" vertex="1">
           <mxGeometry height="137" width="316" x="136" y="-348" as="geometry" />
@@ -142,7 +145,7 @@
         <mxCell id="uswLFm52rH1UTcurkBJ_-18" parent="uswLFm52rH1UTcurkBJ_-13" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="316" y="94" as="geometry" />
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-20" parent="uswLFm52rH1UTcurkBJ_-13" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="+ checkForWall(List&amp;lt;Car&amp;gt; cars): List&amp;lt;WallCollision&amp;gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;" vertex="1">
+        <mxCell id="uswLFm52rH1UTcurkBJ_-20" parent="uswLFm52rH1UTcurkBJ_-13" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="&lt;div&gt;+ CollisionDetector(width: int, height: int)&lt;/div&gt;+ checkForWall(List&amp;lt;Car&amp;gt; cars): List&amp;lt;WallCollision&amp;gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;" vertex="1">
           <mxGeometry height="35" width="316" y="102" as="geometry" />
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-31" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=55;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Observer&lt;/b&gt;" vertex="1">
@@ -154,7 +157,7 @@
         <mxCell id="uswLFm52rH1UTcurkBJ_-36" parent="uswLFm52rH1UTcurkBJ_-31" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="166" y="75" as="geometry" />
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-38" parent="uswLFm52rH1UTcurkBJ_-31" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="+ onModelChanged(): void" vertex="1">
+        <mxCell id="uswLFm52rH1UTcurkBJ_-38" parent="uswLFm52rH1UTcurkBJ_-31" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="+ update(): void" vertex="1">
           <mxGeometry height="20" width="166" y="83" as="geometry" />
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-39" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=55;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;" value="&lt;font&gt;&lt;br&gt;&lt;b style=&quot;&quot;&gt;CarSnapshot&lt;/b&gt;&lt;/font&gt;" vertex="1">
@@ -191,12 +194,12 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-51" edge="1" parent="1" source="xhUJIbbabXjmeBpnlK7J-17" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.009;exitY=0.101;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;libavoidRouting=1;exitPerimeter=0;" value="">
-          <mxGeometry relative="1" width="160" x="-0.1578" as="geometry">
+          <mxGeometry relative="1" width="160" x="-0.0993" as="geometry">
             <Array as="points">
-              <mxPoint x="770" y="517" />
+              <mxPoint x="768" y="517" />
             </Array>
             <mxPoint x="724.8" y="348.8" as="sourcePoint" />
-            <mxPoint x="769.6" y="399.9" as="targetPoint" />
+            <mxPoint x="768.2" y="413.33" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-52" edge="1" parent="1" source="8aiH5RQxprynuO4ofdR3-18" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="xhUJIbbabXjmeBpnlK7J-17" value="">
@@ -241,7 +244,7 @@
         <mxCell id="uswLFm52rH1UTcurkBJ_-64" parent="uswLFm52rH1UTcurkBJ_-59" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="256" y="93" as="geometry" />
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-65" parent="uswLFm52rH1UTcurkBJ_-59" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="+ Wall Collision(car: Car, wall: Direction)&lt;div&gt;+ getCar(): Car&lt;/div&gt;&lt;div&gt;+ getWall(): Direction&lt;/div&gt;" vertex="1">
+        <mxCell id="uswLFm52rH1UTcurkBJ_-65" parent="uswLFm52rH1UTcurkBJ_-59" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" value="+ WallCollision(car: Car, wall: Direction)&lt;div&gt;+ getCar(): Car&lt;/div&gt;&lt;div&gt;+ getWall(): Direction&lt;/div&gt;" vertex="1">
           <mxGeometry height="47" width="256" y="101" as="geometry" />
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-67" edge="1" parent="1" source="uswLFm52rH1UTcurkBJ_-59" style="endArrow=open;endSize=12;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
@@ -303,16 +306,6 @@
             <mxPoint x="429" y="-112" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-74" edge="1" parent="1" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.4593" as="geometry">
-            <Array as="points">
-              <mxPoint x="70.5" y="-804" />
-              <mxPoint x="70.5" y="-320.1" />
-            </Array>
-            <mxPoint x="691.27" y="-804" as="sourcePoint" />
-            <mxPoint x="128.07" y="-320.13" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-76" edge="1" parent="1" style="endArrow=open;endSize=12;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.305;entryY=0.017;entryDx=0;entryDy=0;entryPerimeter=0;" target="8aiH5RQxprynuO4ofdR3-18" value="">
           <mxGeometry height="50" relative="1" width="50" x="0.0063" as="geometry">
             <Array as="points">
@@ -320,16 +313,6 @@
             </Array>
             <mxPoint x="874" y="-72.67" as="sourcePoint" />
             <mxPoint x="985" y="-208" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-77" edge="1" parent="1" source="xhUJIbbabXjmeBpnlK7J-75" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="8aiH5RQxprynuO4ofdR3-18" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <Array as="points">
-              <mxPoint x="1420.87" y="-795.25" />
-              <mxPoint x="1415.53" y="75.75" />
-            </Array>
-            <mxPoint x="1408.07" y="-446" as="sourcePoint" />
-            <mxPoint x="1397.4" y="100.13" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-78" edge="1" parent="1" source="uswLFm52rH1UTcurkBJ_-7" style="endArrow=open;endSize=12;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.996;exitY=0.124;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.084;entryY=0.019;entryDx=0;entryDy=0;entryPerimeter=0;" target="uswLFm52rH1UTcurkBJ_-31" value="">
@@ -356,7 +339,7 @@
             <mxPoint x="1022" y="-134" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="uswLFm52rH1UTcurkBJ_-81" edge="1" parent="1" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.291;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;" target="uswLFm52rH1UTcurkBJ_-39" value="">
+        <mxCell id="uswLFm52rH1UTcurkBJ_-81" edge="1" parent="1" source="uswLFm52rH1UTcurkBJ_-90" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.291;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.848;exitY=1.009;exitDx=0;exitDy=0;exitPerimeter=0;" target="uswLFm52rH1UTcurkBJ_-39" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="1228.4" y="-337.4" as="sourcePoint" />
             <mxPoint x="1022" y="-134" as="targetPoint" />
@@ -399,7 +382,7 @@
         <mxCell id="uswLFm52rH1UTcurkBJ_-87" edge="1" parent="1" source="xhUJIbbabXjmeBpnlK7J-75" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;libavoidRouting=1;" target="uswLFm52rH1UTcurkBJ_-5" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="874" y="-774" />
+              <mxPoint x="874" y="-780" />
             </Array>
             <mxPoint x="868" y="-549" as="sourcePoint" />
             <mxPoint x="918" y="-599" as="targetPoint" />
@@ -431,7 +414,7 @@
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
               <mxPoint x="832.5" y="-764.8" />
-              <mxPoint x="1107.5" y="-764.8" />
+              <mxPoint x="1145" y="-764.8" />
             </Array>
             <mxPoint x="941" y="-577" as="sourcePoint" />
             <mxPoint x="991" y="-627" as="targetPoint" />
@@ -450,13 +433,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="uswLFm52rH1UTcurkBJ_-95" edge="1" parent="1" source="xhUJIbbabXjmeBpnlK7J-9" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;exitX=0.314;exitY=0.002;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.6087" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="0.7256" as="geometry">
             <Array as="points">
               <mxPoint x="548.7" y="442.5" />
               <mxPoint x="699" y="442.5" />
             </Array>
             <mxPoint x="537" y="446" as="sourcePoint" />
-            <mxPoint x="699" y="396" as="targetPoint" />
+            <mxPoint x="699" y="412.8" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
