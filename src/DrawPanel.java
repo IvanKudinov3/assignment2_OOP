@@ -8,12 +8,12 @@ import javax.swing.*;
 
 // This panel represents the animated part of the view with the car images.
 
-public class DrawPanel extends JPanel {
+public class DrawPanel extends JPanel implements CarUpdateListener {
     // Just a single image, TODO: Generalize
-    BufferedImage volvoImage;
-    BufferedImage saabImage;
+    private BufferedImage volvoImage;
+    private BufferedImage saabImage;
     // To keep track of a single car's position
-    ArrayList<Car> cars;
+    private ArrayList<Car> cars;
 
     // Initializes the panel and reads the images
     public DrawPanel(int x, int y, ArrayList<Car> cars) {
@@ -27,7 +27,6 @@ public class DrawPanel extends JPanel {
                 // You can remove the "pics" part if running outside of IntelliJ and
                 // everything is in the same folder.
                 // volvoImage = ImageIO.read(new File("Volvo240.jpg"));
-
                 if (car instanceof Volvo240)
                     volvoImage = ImageIO.read(DrawPanel.class.getResourceAsStream("pics/Volvo240.jpg"));
                 else if (car instanceof Saab95)
@@ -40,10 +39,7 @@ public class DrawPanel extends JPanel {
         }
     }
 
-
-
     // This method is called each time the panel updates/refreshes/repaints itself
-    // TODO: Change to suit your needs.
     @Override
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
@@ -55,5 +51,10 @@ public class DrawPanel extends JPanel {
             else if (car instanceof Saab95)
                 g.drawImage(saabImage, (int) car.getPosition().getX(), (int) car.getPosition().getY(), null);
         }
+    }
+
+    @Override
+    public void onCarsUpdated(){
+        repaint();
     }
 }

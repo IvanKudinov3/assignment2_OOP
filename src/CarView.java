@@ -17,8 +17,7 @@ public class CarView extends JFrame {
     public static final int X = 800;
     public static final int Y = 800;
 
-    // The controller member
-    CarController carC;
+    CarViewListener listener;
     DrawPanel drawPanel;
 
 
@@ -40,21 +39,25 @@ public class CarView extends JFrame {
     JButton startButton = new JButton("Start all cars");
     JButton stopButton = new JButton("Stop all cars");
 
+    JButton createVolvo = new JButton("Create a volvo");
+    JButton createSaab = new JButton("Create a Saab");
+
 
     // Constructor
-    public CarView(String framename, CarController cc) {
-        this.carC = cc;
-        initDraPanel(cc);
+    public CarView(String framename, DrawPanel drawP) {//CarView depends on the controller - should not be
+    //The drawPanel is now initialised in Application
+        this.drawPanel = drawP;
         initComponents(framename);
+
+
     }
 
-    // Initialising the draw panel by passing Car controller in it
-    private void initDraPanel(CarController cc){
-        this.drawPanel = new DrawPanel(X, Y-240, cc.cars);
+    public void SetListener(CarViewListener listener){
+        this.listener = listener;
     }
+
 
     // Sets everything in place and fits everything
-    // TODO: Take a good look and make sure you understand (roughly) how these methods and components work
     private void initComponents(String title) {
         this.setTitle(title);
         this.setPreferredSize(new Dimension(X,Y));
@@ -89,6 +92,8 @@ public class CarView extends JFrame {
         controlPanel.add(turboOffButton, 3);
         controlPanel.add(leftButton, 4);
         controlPanel.add(rightButton, 5);
+        controlPanel.add(createSaab, 6);
+        controlPanel.add(createVolvo, 7);
         controlPanel.setPreferredSize(new Dimension((X/2)+4, 200));
         this.add(controlPanel);
         controlPanel.setBackground(Color.CYAN);
@@ -106,37 +111,44 @@ public class CarView extends JFrame {
         // This actionListener is for the gas button only
         // TODO: Create more for each component as necessary
         gasButton.addActionListener(e -> {
-            carC.gas(gasAmount);
+            listener.gas(gasAmount);
         });
 
         leftButton.addActionListener(e -> {
-            carC.turnLeft();
+            listener.turnLeft();
         });
 
         rightButton.addActionListener(e -> {
-            carC.turnRight();
+            listener.turnRight();
         });
 
         brakeButton.addActionListener(e -> {
-           carC.brake(brakeAmount);
+            listener.brake(brakeAmount);
         });
 
         startButton.addActionListener(e -> {
-            carC.startEngine();
+            listener.startEngine();
         });
 
         stopButton.addActionListener(e ->{
-            carC.stopEngine();
+            listener.stopEngine();
         });
 
         turboOffButton.addActionListener(e ->{
-            carC.turboOff();
+            listener.turboOff();
         });
 
         turboOnButton.addActionListener(e ->{
-            carC.turboOn();
+            listener.turboOn();
         });
 
+        createSaab.addActionListener(e ->{
+            listener.createSaab();
+        });
+
+        createVolvo.addActionListener(e ->{
+            listener.createVolvo();
+        });
         // Make the panel layout more compact
         this.pack();
 

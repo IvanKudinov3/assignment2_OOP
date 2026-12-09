@@ -1,6 +1,7 @@
 import java.awt.Color;
 import java.awt.geom.Point2D;
 import java.io.IOException;
+import java.util.ArrayList;
 
 public abstract class Car implements Movable {
 
@@ -11,7 +12,6 @@ public abstract class Car implements Movable {
     private String modelName;
     private Point2D.Double position;
     private Direction direction;
-
 
     // Constructor
     public Car(int nrDoors, double enginePower, Color color, String modelName, double x, double y) {
@@ -108,14 +108,17 @@ public abstract class Car implements Movable {
 
     public void CheckForWall() {
         if (getPosition().getX() == 700 || getPosition().getX() > 700) {
+            position.setLocation(699, position.getY());
             DoUTurn();
         } else if (getPosition().getX() < 0) {
+            position.setLocation(1, position.getY());
             DoUTurn();
         } else if (getPosition().getY() == 500 || getPosition().getY() > 500 ) {
+            position.setLocation(position.getX(), 499);
             DoUTurn();
         } else if (getPosition().getY() < 0) {
+            position.setLocation(position.getX(), 1);
             DoUTurn();
-
         }
     }
 
