@@ -1,5 +1,4 @@
 import java.awt.Color;
-import java.awt.geom.Point2D;
 
 public abstract class Car implements Movable {
 
@@ -8,7 +7,8 @@ public abstract class Car implements Movable {
     private double currentSpeed;
     private Color color;
     private String modelName;
-    private Point2D.Double position;
+    private double x;
+    private double y;
     private Direction direction;
 
 
@@ -19,7 +19,8 @@ public abstract class Car implements Movable {
         this.color = color;
         this.modelName = modelName;
         currentSpeed = 0;
-        this.position = new Point2D.Double(0,0);
+        this.x = 0;
+        this.y = 0;
         direction = Direction.NORTH;
     }
 
@@ -59,7 +60,17 @@ public abstract class Car implements Movable {
         currentSpeed = 0;
     }
 
-    public Point2D.Double getPosition(){ return position; }
+
+    public double getX(){
+        return x;
+    }
+    public double getY(){
+        return y;
+    }
+    public void setPosition(double x, double y){
+        this.x = x;
+        this.y = y;
+    }
 
     // However each car has its own speed factor
     public abstract double speedFactor();
@@ -96,26 +107,26 @@ public abstract class Car implements Movable {
     @Override
     public void move() {
         if (direction == Direction.NORTH) {
-            position.y += currentSpeed;
+            y += currentSpeed;
         }  else if (direction == Direction.EAST) {
-            position.x += currentSpeed;
+            x += currentSpeed;
         }  else if (direction == Direction.SOUTH) {
-            position.y -= currentSpeed;
+            y -= currentSpeed;
         }  else if (direction == Direction.WEST) {
-            position.x -= currentSpeed;
+            x -= currentSpeed;
         }
         checkForWall();
     }
 
     private void checkForWall() {
-        int x = (int) Math.round(getPosition().getX());
-        int y = (int) Math.round(getPosition().getY());
+        int x = (int) Math.round(getX());
+        int y = (int) Math.round(getY());
 
         if (x >= 700 && getDirection() == Direction.EAST) {
             stopEngine();
             turnRight();
             turnRight();
-            getPosition().setLocation(700, getPosition().getY());
+            setPosition(700, getY());
             startEngine();
         }
 
@@ -123,7 +134,7 @@ public abstract class Car implements Movable {
             stopEngine();
             turnLeft();
             turnLeft();
-            getPosition().setLocation(0, getPosition().getY());
+            setPosition(0, getY());
             startEngine();
         }
 
@@ -131,7 +142,7 @@ public abstract class Car implements Movable {
             stopEngine();
             turnRight();
             turnRight();
-            getPosition().setLocation(getPosition().getX(),0);
+            setPosition(getX(), 0);
             startEngine();
         }
 
@@ -139,7 +150,7 @@ public abstract class Car implements Movable {
             stopEngine();
             turnLeft();
             turnLeft();
-            getPosition().setLocation(getPosition().getX(), 500);
+            setPosition(getX(), 500);
             startEngine();
         }
 

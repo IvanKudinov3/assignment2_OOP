@@ -41,8 +41,8 @@ public class DrawPanel extends JPanel {
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
         for (Car car : cars) {
-            int x = (int) Math.round(car.getPosition().getX());
-            int y = (int) Math.round(car.getPosition().getY());
+            int x = (int) Math.round(car.getX());
+            int y = (int) Math.round(car.getY());
             BufferedImage image = carImages.get(car.getModelName());
             g.drawImage(image, x, y, null);
         }
