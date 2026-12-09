@@ -1,93 +1,47 @@
-import javax.swing.*;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
-import java.util.ArrayList;
-
 /*
- * This class represents the Controller part in the MVC pattern.
- * Its responsibilities are to listen to the View and responds in an appropriate manner by
- * modifying the model state and the updating the view.
+ * Handles user input and delegates simulation operations
+ * to the SimulationModel
  */
 
 public class CarController {
-    // The delay (ms) corresponds to 20 updates/second (hz)
-    private final int delay = 50;
-    // The timer is started with a listener (see below) that executes the statements
-    // each step between delays.
-    private final Timer timer = new Timer(delay, new TimerListener());
 
-    // The frame that represents this instance View of the MVC pattern
-    CarView frame;
-    // TODO A list of cars, modify if needed
-    ArrayList<Car> cars = new ArrayList<>();
+    // Controller delegates to the Model instead of storing cars itself
+    private final SimulationModel model;
 
-    public void startTimer() {
-        this.timer.start();
+    public CarController(SimulationModel model) {
+        this.model = model;
     }
 
-    /* Each step, the TimerListener moves all cars in the list and tells the
-     * view to update its images. TODO Change this method to your needs.
-     */
-    private class TimerListener implements ActionListener {
-        public void actionPerformed(ActionEvent e) {
-
-            for (Car car : cars) {
-                car.move();
-                frame.updateView();
-            }
-        }
+    // The buttons call these methods
+    public void gas(int amount) {
+        model.gas(amount);
     }
 
-    void gas(int amount) {
-        // TODO adapt to your needs
-        double gas = ((double) amount) / 100;
-        for (Car car : cars) {
-            car.gas(gas);
-        }
-    }
-    void turnRight(){
-        for (Car car : cars) {
-            car.turnRight();
-        }
-    }
-    void turnLeft() {
-        for (Car car : cars) {
-            car.turnLeft();
-        }
+    public void brake(int amount) {
+        model.brake(amount);
     }
 
-    void brake(double amount){
-        double brake = (amount) / 100;
-        for (Car car : cars) {
-            car.brake(brake);
-        }
+    public void turnRight() {
+        model.turnRight();
     }
 
-    void stopAllCars() {
-        for (Car car : cars) {
-            car.stopEngine();
-        }
+    public void turnLeft() {
+        model.turnLeft();
     }
 
-    void startAllCars() {
-        for (Car car : cars) {
-            car.startEngine();
-        }
+    public void stopAllCars() {
+        model.stopAllCars();
     }
 
-    void turboOn() {
-       for (Car  car : cars) {
-           if (car instanceof Turbo turboCar) {
-               turboCar.setTurboOn();
-           }
-       }
+    public void startAllCars() {
+        model.startAllCars();
     }
 
-    void turboOff() {
-        for (Car car : cars) {
-            if (car instanceof Turbo turboCar) {
-                turboCar.setTurboOff();
-            }
-        }
+    public void turboOn() {
+        model.setTurboOn();
+    }
+
+    public void turboOff() {
+        model.setTurboOff();
     }
 }

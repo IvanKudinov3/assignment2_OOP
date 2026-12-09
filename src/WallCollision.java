@@ -1,4 +1,6 @@
+// Holds the car and wall involved in a detected collision
 public class WallCollision {
+    // the reference cannot be reassigned but the car remains mutable
     private final Car car;
     private final Direction wall;
 

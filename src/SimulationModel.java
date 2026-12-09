@@ -1,11 +1,14 @@
 import java.util.ArrayList;
 import java.util.List;
 
+// Owns the simulation state and rules without the Controller
 public class SimulationModel {
+    // Boundaries and a max number of cars allowed
     private static final int WIDTH = 700;
     private static final int HEIGHT = 500;
     private static final int MAX_CARS = 10;
 
+    // The mutable car collection is kept inside the Model
     private final ArrayList<Car> cars;
     private final CollisionDetector collisionDetector;
     private final List<Observer> observers;
@@ -56,7 +59,7 @@ public class SimulationModel {
         notifyObservers();
     }
 
-    // Snapshot generation
+    // Builds snapshots instead of giving access to the cars
     public List<CarSnapshot> getCars() {
         List<CarSnapshot> snapshots = new ArrayList<>();
 
@@ -72,7 +75,7 @@ public class SimulationModel {
         return List.copyOf(snapshots);
     }
 
-    // Acceleration and braking
+    // Acceleration and braking according to the range expected by the Car
     public void gas(int amount) {
         double gas = ((double) amount) / 100;
 
@@ -127,7 +130,7 @@ public class SimulationModel {
         notifyObservers();
     }
 
-    // Turbo control
+    // Turbo control only for the cars that support this
     public void setTurboOn() {
         for (Car car : cars) {
             if (car instanceof Turbo turboCar) {
@@ -148,7 +151,7 @@ public class SimulationModel {
         notifyObservers();
     }
 
-    // Simulation update
+    // Simulation step: move, detect collisions, resolve and notify the observer
     public void update() {
         for (Car car : cars) {
             car.move();
@@ -164,12 +167,13 @@ public class SimulationModel {
         notifyObservers();
     }
 
-    // Collision response
+    // Handle a detected wall collision separate from the detection logic
     private void handleWallCollision(WallCollision collision) {
         Car car = collision.getCar();
 
         car.stopEngine();
         car.reverseDirection();
+
 
         switch (collision.getWall()) {
             case EAST -> car.setPosition(WIDTH, car.getY());

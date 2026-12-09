@@ -1,5 +1,6 @@
 import java.awt.*;
 
+// A Volvo uses the shared car behaviour with own trim factor
 public class Volvo240 extends Car {
 
     public final static double trimFactor = 1.25;

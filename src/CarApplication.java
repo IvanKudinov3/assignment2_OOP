@@ -1,18 +1,32 @@
+import javax.swing.Timer;
+import javax.swing.SwingUtilities;
+
+// Creates and connects the MVC components, then starts the simulation
 void main() {
-    // Instance of this class
-    CarController cc = new CarController();
+    // Initialisation of Swing components
+    SwingUtilities.invokeLater(() -> {
 
-    // Initialization of CarFactory
-    CarFactory factory = new CarFactory();
+        // Create the Model
+        SimulationModel model = new SimulationModel();
 
-    // TODO uncomment, and adapt if necessary
-    cc.cars.add(factory.createCar("Volvo240"));
+        // Create the Controller
+        CarController carController = new CarController(model);
 
-    Car saab = factory.createCar("Saab95");
-    saab.setPosition(0, 150);
-    cc.cars.add(saab);
+        // The DrawPanel receives the Model so it can request snapshots
+        DrawPanel drawPanel = new DrawPanel(CarView.X, CarView.Y - 240, model);
 
-    // Start a new view and send a reference to the controller
-    cc.frame = new CarView("CarSim 1.0", cc);
-    cc.startTimer();
+        // Register the DrawPanel to receive state changes notification
+        model.addObserver(drawPanel);
+
+        // Model uses the Factory to create the two initial cars
+        model.addCars("Volvo240");
+        model.addCars("Saab95");
+
+        // Create the view
+        new CarView("CarSim 1.0", carController, drawPanel);
+
+        // Trigger a simulation update every 50ms
+        Timer timer = new Timer(50, new TimerListener(model));
+        timer.start();
+    });
 }

@@ -1,6 +1,7 @@
 import java.util.List;
 import java.util.ArrayList;
 
+// Detects wall collision without changing the state of any car
 public class CollisionDetector {
     private final int width;
     private final int height;
@@ -10,12 +11,14 @@ public class CollisionDetector {
         this.height = height;
     }
 
+    // Return the affected cars and walls for the Model
     public List<WallCollision> checkForWall(List<Car> cars) {
         List<WallCollision> collisions = new ArrayList<>();
         for (Car car : cars) {
             int x = (int) Math.round(car.getX());
             int y = (int) Math.round(car.getY());
 
+            // Reports a wall only "if"
             if (x >= width && car.getDirection() == Direction.EAST) {
                   collisions.add(new WallCollision(car, Direction.EAST));
             } else if (x <= 0 && car.getDirection() == Direction.WEST) {
@@ -26,6 +29,7 @@ public class CollisionDetector {
                   collisions.add(new WallCollision(car, Direction.NORTH));
             }
         }
+        // No wall collisions were detected
         return collisions;
     }
 }

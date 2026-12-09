@@ -1,5 +1,6 @@
 import java.util.List;
 
+// Tests car behaviour and wall detection
 class CarTest {
     private static void reportResult(String testName, boolean success) {
         IO.println((success ? "SUCCESS: " : "FAILURE: ") + testName);
@@ -81,7 +82,7 @@ class CarTest {
 
     }
 
-    // Test negativeGas
+    // Test whether negative Gas is ignored
     private static void testNegativeGas() {
         Volvo240 volvo240 = new Volvo240();
 
@@ -96,7 +97,7 @@ class CarTest {
         reportResult("Negative gas does not change speed",result);
     }
 
-    // Test negativeBrake
+    // Test whether negative Brake is ignored
     public static void testNegativeBrake() {
         Volvo240 volvo240 = new Volvo240();
 
@@ -111,7 +112,7 @@ class CarTest {
         reportResult("Negative brake does not change speed",result);
     }
 
-    // Test currentSpeed always >= 0.0
+    // Test continue braking does not make the speed negative
     private static void testBrakeNeverNegative () {
         Volvo240 volvo240 = new Volvo240();
 
@@ -136,7 +137,7 @@ class CarTest {
         reportResult("Gas does not exceed engine power", result);
     }
 
-    // Test
+    // Tests gas input above 1
     private static void  testGasAboveOne() {
         Volvo240 volvo240 = new Volvo240();
 
@@ -151,7 +152,7 @@ class CarTest {
         reportResult("Gas above 1 does not change speed", result);
     }
 
-    // Test
+    // Test brake input above 1
     private static void  testBrakeAboveOne() {
         Volvo240 volvo240 = new Volvo240();
 
@@ -240,6 +241,7 @@ class CarTest {
         reportResult("Wall collision detection works correctly", result);
     }
 
+    // Run all the tests
     static void main() {
         testTurbo();
         testStartEngine();

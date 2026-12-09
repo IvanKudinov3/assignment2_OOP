@@ -3,22 +3,21 @@ import java.awt.image.BufferedImage;
 import java.io.IOException;
 import javax.imageio.ImageIO;
 import javax.swing.*;
-import java.util.ArrayList;
 import java.util.Map;
 import java.util.HashMap;
 import java.util.Objects;
 
-// This panel represents the animated part of the view with the car images.
-
-public class DrawPanel extends JPanel {
+// Displays the cars and observes the Model for changes
+public class DrawPanel extends JPanel implements Observer {
     BufferedImage volvoImage;
 
-    ArrayList<Car> cars;
+    // Requests snapshots from the Model instead of storing mutable cars
+    private final SimulationModel model;
     Map<String, BufferedImage> carImages = new HashMap<>();
 
-    // Initializes the panel and reads the images
-    public DrawPanel(int x, int y, ArrayList<Car> cars) {
-        this.cars = cars;
+    // Initialises the panel and loads images once, using the model name as a map key
+    public DrawPanel(int x, int y, SimulationModel  model) {
+        this.model = model;
         this.setDoubleBuffered(true);
         this.setPreferredSize(new Dimension(x, y));
         this.setBackground(Color.green);
@@ -36,11 +35,16 @@ public class DrawPanel extends JPanel {
         }
     }
 
-    // This method is called each time the panel updates/refreshes/repaints itself
+    // Observer notification only requests a repaint
+    @Override
+    public void update() {
+        repaint();
+    }
+    // Pull fresh snapshots when Swing paints the panel
     @Override
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
-        for (Car car : cars) {
+        for (CarSnapshot car: model.getCars()) {
             int x = (int) Math.round(car.getX());
             int y = (int) Math.round(car.getY());
             BufferedImage image = carImages.get(car.getModelName());

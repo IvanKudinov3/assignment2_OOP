@@ -1,5 +1,6 @@
 import java.awt.*;
 
+// A Saab shared the common Car behaviour and also supports turbo
 public class Saab95 extends Car implements Turbo{
 
     private boolean turboOn;

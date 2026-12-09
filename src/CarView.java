@@ -2,21 +2,18 @@ import javax.swing.*;
 import java.awt.*;
 
 /**
- * This class represents the full view of the MVC pattern of your car simulator.
- * It initializes with being center on the screen and attaching its controller in its state.
- * It communicates with the Controller by calling its methods when an action fires in
- * its components.
- * TODO: Write more actionListeners and wire the rest of the buttons
+ * Creates the window and controls for the car simulator
+ * Button events are passed to the Controller, while DrawPanel displays the car
  **/
 
 public class CarView extends JFrame {
     public static final int X = 800;
     public static final int Y = 800;
 
-    // The controller member
-    CarController carC;
+    // The controller handles actions instead of changing cars directly
+    private final CarController carC;
 
-    private DrawPanel drawPanel;
+    private final DrawPanel drawPanel;
 
     JPanel controlPanel = new JPanel();
 
@@ -37,24 +34,20 @@ public class CarView extends JFrame {
     JButton startButton = new JButton("Start all cars");
     JButton stopButton = new JButton("Stop all cars");
 
-    // Constructor
-    public CarView(String rename, CarController cc) {
+    // Receive the Controller and DrawPanel from CarApplication
+    public CarView(String rename, CarController cc, DrawPanel drawPanel) {
         this.carC = cc;
+        this.drawPanel = drawPanel;
         initComponents(rename);
     }
 
-    public void updateView() {
-        drawPanel.repaint();
-    }
 
-    // Sets everything in place and fits everything
-    // TODO: Take a good look and make sure you understand (roughly) how these methods and components work
+    // Set up layout, controls and event listener
     private void initComponents(String title) {
         this.setTitle(title);
         this.setPreferredSize(new Dimension(X,Y));
         this.setLayout(new FlowLayout(FlowLayout.LEFT, 0, 0));
 
-        drawPanel = new DrawPanel(X, Y - 240, carC.cars);
         this.add(drawPanel);
 
         SpinnerModel spinnerModel =
@@ -99,8 +92,7 @@ public class CarView extends JFrame {
         stopButton.setPreferredSize(new Dimension(X/5-15,200));
         this.add(stopButton);
 
-        // This actionListener is for the gas button only
-        // TODO: Create more for each component as necessary
+        // Connect each button to the corresponding Controller method
         gasButton.addActionListener(e -> {
             carC.gas(gasAmount);
         });
@@ -138,7 +130,7 @@ public class CarView extends JFrame {
 
         // Get the screen resolution
         Dimension dim = Toolkit.getDefaultToolkit().getScreenSize();
-        // Center the frame
+        // Centre the frame
         this.setLocation(dim.width/2-this.getSize().width/2, dim.height/2-this.getSize().height/2);
         // Make the frame visible
         this.setVisible(true);

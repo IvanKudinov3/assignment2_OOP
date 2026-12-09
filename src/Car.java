@@ -1,18 +1,20 @@
 import java.awt.Color;
 
+// The state and behaviour for all car types, with own def of speed factor
 public abstract class Car implements Movable {
 
-    private int nrDoors;
-    private double enginePower;
+    private final int nrDoors;
+    private final double enginePower;
     private double currentSpeed;
     private Color color;
-    private String modelName;
+    private final String modelName;
+    // Keep coordinates private instead of exposing a mutable position object
     private double x;
     private double y;
     private Direction direction;
 
 
-    // Constructor
+    // Constructor - all cars start facing North with no speed
     public Car(int nrDoors, double enginePower, Color color, String modelName) {
         this.nrDoors = nrDoors;
         this.enginePower = enginePower;
@@ -52,6 +54,7 @@ public abstract class Car implements Movable {
         return direction;
     }
 
+    // Start and stopping are represented by speed, not yet a separate engine state
     public void startEngine() {
         currentSpeed = 0.1;
     }
@@ -72,17 +75,17 @@ public abstract class Car implements Movable {
         this.y = y;
     }
 
-    // However each car has its own speed factor
+    // Subclasses provide the speed factor used by the shared acceleration and braking logic
     public abstract double speedFactor();
 
-    // Fixed
+    // Limit speed to the engine power
     private void incrementSpeed(double amount) {
         currentSpeed = getCurrentSpeed() + speedFactor() * amount;
         if  (currentSpeed > enginePower) {
             currentSpeed = enginePower;
         }
     }
-    // Fixed
+    // Prevent braking from making the speed negative
     private void decrementSpeed(double amount) {
         currentSpeed = getCurrentSpeed() - speedFactor() * amount;
         if (currentSpeed < 0) {
@@ -90,20 +93,21 @@ public abstract class Car implements Movable {
         }
     }
 
-    // Fixed
+    // Only accept amounts between 0 and 1 when accelerating
     public void gas(double amount) {
         if (amount >=0 && amount <=1) {
             incrementSpeed(amount);
         }
     }
 
-    // Fixed
+    // Only accepts amounts between 0 and 1 when braking
     public void brake(double amount) {
         if (amount >=0 && amount <=1) {
             decrementSpeed(amount);
         }
     }
 
+    // Move according to the current direction. Model handles wall collision
     @Override
     public void move() {
         if (direction == Direction.NORTH) {
@@ -115,47 +119,9 @@ public abstract class Car implements Movable {
         }  else if (direction == Direction.WEST) {
             x -= currentSpeed;
         }
-        checkForWall();
     }
 
-    private void checkForWall() {
-        int x = (int) Math.round(getX());
-        int y = (int) Math.round(getY());
-
-        if (x >= 700 && getDirection() == Direction.EAST) {
-            stopEngine();
-            turnRight();
-            turnRight();
-            setPosition(700, getY());
-            startEngine();
-        }
-
-        if (x <= 0 && getDirection() == Direction.WEST) {
-            stopEngine();
-            turnLeft();
-            turnLeft();
-            setPosition(0, getY());
-            startEngine();
-        }
-
-        if (y <= 0 && getDirection() == Direction.SOUTH) {
-            stopEngine();
-            turnRight();
-            turnRight();
-            setPosition(getX(), 0);
-            startEngine();
-        }
-
-        if (y >= 500 && getDirection() == Direction.NORTH) {
-            stopEngine();
-            turnLeft();
-            turnLeft();
-            setPosition(getX(), 500);
-            startEngine();
-        }
-
-    }
-
+    // Two right turns reverse the direction
     public void reverseDirection() {
         turnRight();
         turnRight();
