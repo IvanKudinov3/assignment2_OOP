@@ -1,3 +1,4 @@
+import java.util.List;
 
 class CarTest {
     private static void reportResult(String testName, boolean success) {
@@ -177,6 +178,7 @@ class CarTest {
         reportResult("Saab braking never makes speed negative", result);
     }
 
+    // Test turboOff
     private static void testTurboOff() {
         Saab95 saab95 = new Saab95();
 
@@ -189,6 +191,53 @@ class CarTest {
         boolean result = speedBefore == speedWithTurboOff&& speedWithTurbo > speedBefore ;
         reportResult("Turbo off restores original speed factor", result);
 
+    }
+
+    // Test WallCollision
+    private static void testWallCollision() {
+        CollisionDetector detector = new CollisionDetector(700, 500);
+        Volvo240 volvo = new Volvo240();
+
+        // No collision
+        volvo.setPosition(100, 100);
+        List<WallCollision> collisions = detector.checkForWall(List.of(volvo));
+        boolean result1 = collisions.isEmpty();
+
+        // NORTH wall
+        volvo.setPosition(100, 500);
+        collisions = detector.checkForWall(List.of(volvo));
+        boolean result2 = collisions.size() == 1
+                && collisions.getFirst().getWall() == Direction.NORTH
+                && collisions.getFirst().getCar() == volvo;
+
+        // EAST wall
+        volvo.turnRight();
+        volvo.setPosition(700, 100);
+        collisions = detector.checkForWall(List.of(volvo));
+        boolean result3 = collisions.size() == 1
+                && collisions.getFirst().getWall() == Direction.EAST
+                && collisions.getFirst().getCar() == volvo;
+
+        // SOUTH wall
+        volvo.turnRight();
+        volvo.setPosition(100, 0);
+        collisions = detector.checkForWall(List.of(volvo));
+        boolean result4 = collisions.size() == 1
+                && collisions.getFirst().getWall() == Direction.SOUTH
+                && collisions.getFirst().getCar() == volvo;
+
+        // WEST wall
+        volvo.turnRight();
+        volvo.setPosition(0, 100);
+        collisions = detector.checkForWall(List.of(volvo));
+        boolean result5 = collisions.size() == 1
+                && collisions.getFirst().getWall() == Direction.WEST
+                && collisions.getFirst().getCar() == volvo;
+
+        boolean result = result1 && result2 && result3
+                && result4 && result5;
+
+        reportResult("Wall collision detection works correctly", result);
     }
 
     static void main() {
@@ -206,5 +255,6 @@ class CarTest {
         testBrakeAboveOne();
         testSaabBrakeNeverNegative();
         testTurboOff();
+        testWallCollision();
     }
 }
