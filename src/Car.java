@@ -156,6 +156,11 @@ public abstract class Car implements Movable {
 
     }
 
+    public void reverseDirection() {
+        turnRight();
+        turnRight();
+    }
+
     @Override
     public void turnLeft() {
         if (direction == Direction.NORTH) {
