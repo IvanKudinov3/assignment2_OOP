@@ -41,7 +41,7 @@ public class CarView extends JFrame {
 
     JButton createVolvo = new JButton("Create a volvo");
     JButton createSaab = new JButton("Create a Saab");
-
+    JButton removeCar = new JButton("Remove Volvo");
 
     // Constructor
     public CarView(String framename, DrawPanel drawP) {//CarView depends on the controller - should not be
@@ -94,6 +94,7 @@ public class CarView extends JFrame {
         controlPanel.add(rightButton, 5);
         controlPanel.add(createSaab, 6);
         controlPanel.add(createVolvo, 7);
+        controlPanel.add(removeCar, 8);
         controlPanel.setPreferredSize(new Dimension((X/2)+4, 200));
         this.add(controlPanel);
         controlPanel.setBackground(Color.CYAN);
@@ -149,6 +150,11 @@ public class CarView extends JFrame {
         createVolvo.addActionListener(e ->{
             listener.createVolvo();
         });
+
+        removeCar.addActionListener(e ->{
+            listener.removeCar();
+        });
+
         // Make the panel layout more compact
         this.pack();
 

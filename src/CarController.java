@@ -51,12 +51,28 @@ public class CarController implements CarViewListener{
 
     @Override
     public void createVolvo(){
-        cars.add(new Volvo240());
+        if (cars.size() == 5)
+            return;
+        else
+            cars.add(new Volvo240());
     }
 
     @Override
     public void createSaab(){
-        cars.add(new Saab95());
+        if (cars.size() == 5)
+            return;
+        else
+            cars.add(new Saab95());
+    }
+
+    @Override
+    public void removeCar(){
+        for(Car car: cars ){
+            if (car instanceof Volvo240) {
+                cars.remove(car);
+                break;
+            }
+        }
     }
 
     @Override

@@ -9,4 +9,5 @@ public interface CarViewListener {
     void turboOn();
     void createVolvo();
     void createSaab();
+    void removeCar();
 }
