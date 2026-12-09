@@ -177,6 +177,20 @@ class CarTest {
         reportResult("Saab braking never makes speed negative", result);
     }
 
+    private static void testTurboOff() {
+        Saab95 saab95 = new Saab95();
+
+        double speedBefore = saab95.speedFactor();
+        saab95.setTurboOn();
+        double speedWithTurbo = saab95.speedFactor();
+        saab95.setTurboOff();
+        double speedWithTurboOff = saab95.speedFactor();
+
+        boolean result = speedBefore == speedWithTurboOff&& speedWithTurbo > speedBefore ;
+        reportResult("Turbo off restores original speed factor", result);
+
+    }
+
     static void main() {
         testTurbo();
         testStartEngine();
@@ -191,5 +205,6 @@ class CarTest {
         testGasAboveOne();
         testBrakeAboveOne();
         testSaabBrakeNeverNegative();
+        testTurboOff();
     }
 }

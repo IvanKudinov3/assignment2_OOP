@@ -77,16 +77,16 @@ public class CarController {
 
     void turboOn() {
        for (Car  car : cars) {
-           if (car instanceof Saab95 saab95) {
-               saab95.setTurboOn();
+           if (car instanceof Turbo turboCar) {
+               turboCar.setTurboOn();
            }
        }
     }
 
     void turboOff() {
         for (Car car : cars) {
-            if (car instanceof Saab95 saab95) {
-                saab95.setTurboOff();
+            if (car instanceof Turbo turboCar) {
+                turboCar.setTurboOff();
             }
         }
     }
