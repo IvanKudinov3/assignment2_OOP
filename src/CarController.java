@@ -44,4 +44,14 @@ public class CarController {
     public void turboOff() {
         model.setTurboOff();
     }
+
+    // Car creation is the responsibility of the Model
+    public void addCar(String modelName) {
+        model.addCars(modelName);
+    }
+
+    // Car removal is the responsibility of the model
+    public void removeCar() {
+        model.removeCar();
+    }
 }

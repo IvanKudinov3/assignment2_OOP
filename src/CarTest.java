@@ -1,4 +1,5 @@
 import java.util.List;
+import java.util.ArrayList;
 
 // Tests car behaviour and wall detection
 class CarTest {
@@ -241,6 +242,168 @@ class CarTest {
         reportResult("Wall collision detection works correctly", result);
     }
 
+    // Tests that cars can be added through the Controller
+    private static void testAddCar() {
+        SimulationModel model = new SimulationModel();
+        CarController controller = new CarController(model);
+
+        controller.addCar("Volvo240");
+        controller.addCar("Saab95");
+
+        List<CarSnapshot> cars = model.getCars();
+
+        boolean result = cars.size() == 2
+                && cars.getFirst().getModelName().equals("Volvo240")
+                && cars.getLast().getModelName().equals("Saab95");
+
+        reportResult("Cars are added correctly", result);
+    }
+
+    // Tests that the most recently added car is removed
+    private static void testRemoveCar() {
+        SimulationModel model = new SimulationModel();
+        CarController controller = new CarController(model);
+
+        controller.addCar("Volvo240");
+        controller.addCar("Saab95");
+
+        controller.removeCar();
+
+        List<CarSnapshot> cars = model.getCars();
+
+        boolean result = cars.size() == 1
+                && cars.getFirst().getModelName().equals("Volvo240");
+
+        reportResult("Last added car is removed correctly", result);
+    }
+
+    // Tests that the simulation cannot load more than 10 cars
+    private static void testMaximumCars() {
+        SimulationModel model = new SimulationModel();
+        CarController controller = new CarController(model);
+
+        for (int i = 0; i < 10; i++) {
+            controller.addCar("Volvo240");
+        }
+
+        boolean result1 = model.getCars().size() == 10;
+
+        controller.addCar("Saab95");
+
+        boolean result2 = model.getCars().size() == 10;
+
+        reportResult("Maximum limit of 10 cars is respected",
+                result1 && result2);
+    }
+
+    // Tests that removing a car from an empty collection won't break the app
+    private static void testRemoveFromEmpty() {
+        SimulationModel model = new SimulationModel();
+        CarController controller = new CarController(model);
+
+        controller.addCar("Volvo240");
+        controller.removeCar();
+        controller.removeCar();
+
+        boolean result = model.getCars().isEmpty();
+
+        reportResult("Removing from an empty collection is safe", result);
+    }
+
+    // Tests that registered observers receive simulation updates
+    private static void testObserver() {
+        SimulationModel model = new SimulationModel();
+        List<Integer> observedCounts = new ArrayList<>();
+
+        Observer observer = () -> observedCounts.add(model.getCars().size());
+
+        model.addObserver(observer);
+
+        model.addCars("Volvo240");
+        model.update();
+        model.removeCar();
+        model.removeCar();
+
+        boolean result1 = observedCounts.equals(List.of(1, 1, 0));
+
+        // A not registered observer no longer receive updates.
+        model.removeObserver(observer);
+        model.addCars("Saab95");
+
+        boolean result2 = observedCounts.size() == 3;
+
+        reportResult("Observer notifications work correctly",
+                result1 && result2);
+    }
+
+    // Tests that an existing snapshot does not change when a car moves
+    private static void testSnapshotImmutability() {
+        SimulationModel model = new SimulationModel();
+        model.addCars("Volvo240");
+
+        List<CarSnapshot> snapshots = model.getCars();
+        CarSnapshot before = snapshots.getFirst();
+
+        model.startAllCars();
+        model.gas(50);
+        model.update();
+
+        CarSnapshot after = model.getCars().getFirst();
+
+        boolean result1 = before.getX() == 0
+                && before.getY() == 0
+                && before.getCurrentSpeed() == 0;
+
+        boolean result2 = after.getY() > before.getY()
+                && after.getCurrentSpeed() > before.getCurrentSpeed();
+
+        // The returned collection can not be modified
+        boolean result3 = false;
+
+        try {
+            snapshots.clear();
+        } catch (UnsupportedOperationException e) {
+            result3 = true;
+        }
+
+        reportResult("Car snapshots are protected from modification",
+                result1 && result2 && result3);
+    }
+
+    // Tests that the Model reverses a car after hitting a wall.
+    private static void testCollisionResponse() {
+        SimulationModel model = new SimulationModel();
+        model.addCars("Volvo240");
+
+        model.startAllCars();
+
+        for (int i = 0; i < 8; i++) {
+            model.gas(100);
+        }
+
+        // Move the car until it reaches the NORTH wall
+        for (int i = 0; i < 100; i++) {
+            model.update();
+
+            if (model.getCars().getFirst().getY() >= 500) {
+                break;
+            }
+        }
+
+        double positionAtWall = model.getCars().getFirst().getY();
+
+        boolean result1 = positionAtWall == 500;
+
+        model.update();
+
+        double positionAfterCollision = model.getCars().getFirst().getY();
+
+        boolean result2 = positionAfterCollision < positionAtWall;
+
+        reportResult("Model handles wall collision correctly",
+                result1 && result2);
+    }
+
     // Run all the tests
     static void main() {
         testTurbo();
@@ -258,5 +421,12 @@ class CarTest {
         testSaabBrakeNeverNegative();
         testTurboOff();
         testWallCollision();
+        testAddCar();
+        testRemoveCar();
+        testMaximumCars();
+        testRemoveFromEmpty();
+        testObserver();
+        testSnapshotImmutability();
+        testCollisionResponse();
     }
 }
