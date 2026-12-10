@@ -144,7 +144,7 @@ public class CarView extends JFrame {
         });
 
         removeCar.addActionListener(e ->{
-            listener.removeCar();
+            listener.removeVolvo();
         });
 
         // Make the panel layout more compact

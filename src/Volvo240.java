@@ -8,6 +8,8 @@ public class Volvo240 extends Car {
         super(4, 100, Color.black, "Volvo240", 0, 0);
     }
 
+
+
     @Override
     public double speedFactor() {
         return getEnginePower() * 0.01 * trimFactor;

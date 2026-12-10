@@ -20,7 +20,7 @@ public class CarController implements CarViewListener{
     // private DrawPanel frame;
     // cars represents the collection of instances of Models of the MVC pattern
     private ArrayList<Car> cars = new ArrayList<>();
-    private CarUpdateListener listener ; //CarUpdateListener listens to the car, whenever action is performed, it updates the panel.
+    private CarUpdateListener updateListener; //CarUpdateListener listens to the car, whenever action is performed, it updates the panel.
 
     public void startTimer() {
         this.timer.start();
@@ -34,13 +34,19 @@ public class CarController implements CarViewListener{
             for (Car car : cars) {
                 car.move();
                 car.CheckForWall();
+
+
             }
-            listener.onCarsUpdated();
+            updateListener.onCarsUpdated();
         }
     }
 
-    public void setListener(DrawPanel frame) {
-        this.listener = frame;
+    public CarController(){
+        addCar(new Saab95());
+    }
+
+    public void setUpdateListener(CarUpdateListener l) {
+        this.updateListener = l;
     }
 
 
@@ -57,21 +63,19 @@ public class CarController implements CarViewListener{
     }
 
     @Override
-    public void createSaab(){
-        if (cars.size() == 5)
-            return;
-        else
-            cars.add(new Saab95());
-    }
-
-    @Override
-    public void removeCar(){
+    public void removeVolvo(){
         for(Car car: cars ){
             if (car instanceof Volvo240) {
                 cars.remove(car);
                 break;
             }
         }
+    }
+    public void addCar(Car car){
+        if (cars.size() == 5)
+            return;
+        else
+            cars.add(car);
     }
 
     @Override
@@ -81,6 +85,7 @@ public class CarController implements CarViewListener{
             car.gas(gas);
         }
     }
+
 
 
     public void turnRight(){
@@ -115,14 +120,14 @@ public class CarController implements CarViewListener{
     public void turboOn(){
         for(Car car : cars){
             if (car instanceof ITurbo)
-                ((Saab95)car).setTurboOn(); //Downcasting to Saab after checking if the car is Saab, then turning on/off turbo
+                ((ITurbo)car).setTurboOn(); //Downcasting to ITurbo after checking if the car has Turbo then turning on/off turbo
         }
     }
 
     public void turboOff(){
         for(Car car : cars){
             if (car instanceof ITurbo)
-                ((Saab95)car).setTurboOff();
+                ((ITurbo)car).setTurboOff();
         }
     }
 }
