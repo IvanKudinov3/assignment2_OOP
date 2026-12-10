@@ -14,7 +14,7 @@ import java.awt.event.ActionListener;
  **/
 
 public class CarView extends JFrame {
-    public static final int X = 800;
+    public static final int X = 1000;
     public static final int Y = 800;
 
     private CarViewListener listener; // listener is notified whenever a button is clicked and acts
@@ -40,7 +40,6 @@ public class CarView extends JFrame {
     JButton stopButton = new JButton("Stop all cars");
 
     private final JButton createVolvo = new JButton("Create a volvo");
-    private final JButton createSaab = new JButton("Create a Saab");
     private final JButton removeCar = new JButton("Remove Volvo");
 
     // Constructor
@@ -90,9 +89,8 @@ public class CarView extends JFrame {
         controlPanel.add(turboOffButton, 3);
         controlPanel.add(leftButton, 4);
         controlPanel.add(rightButton, 5);
-        controlPanel.add(createSaab, 6);
-        controlPanel.add(createVolvo, 7);
-        controlPanel.add(removeCar, 8);
+        controlPanel.add(createVolvo, 6);
+        controlPanel.add(removeCar, 7);
         controlPanel.setPreferredSize(new Dimension((X/2)+4, 200));
         this.add(controlPanel);
         controlPanel.setBackground(Color.CYAN);
@@ -139,10 +137,6 @@ public class CarView extends JFrame {
 
         turboOnButton.addActionListener(e ->{
             listener.turboOn();
-        });
-
-        createSaab.addActionListener(e ->{
-            listener.createSaab();
         });
 
         createVolvo.addActionListener(e ->{
