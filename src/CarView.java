@@ -17,39 +17,37 @@ public class CarView extends JFrame {
     public static final int X = 800;
     public static final int Y = 800;
 
-    CarViewListener listener;
-    DrawPanel drawPanel;
+    private CarViewListener listener; // listener is notified whenever a button is clicked and acts
+    private final DrawPanel drawPanel;
 
 
-    JPanel controlPanel = new JPanel();
+    private final JPanel controlPanel = new JPanel();
 
-    JPanel gasPanel = new JPanel();
-    JSpinner gasSpinner;
-    int gasAmount = 50;
-    JLabel gasLabel = new JLabel("Amount of gas");
-    int brakeAmount = 50;
+    private final JPanel gasPanel = new JPanel();
+    private JSpinner gasSpinner;
+    private int gasAmount = 50;
+    private final JLabel gasLabel = new JLabel("Amount of gas");
+    private int brakeAmount = 50;
 
-    JButton gasButton = new JButton("Gas");
-    JButton brakeButton = new JButton("Brake");
-    JButton leftButton = new JButton("← Turn left ←");
-    JButton rightButton = new JButton("→ Turn right →");
-    JButton turboOnButton = new JButton("Saab Turbo on");
-    JButton turboOffButton = new JButton("Saab Turbo off");
+    private final JButton gasButton = new JButton("Gas");
+    private final JButton brakeButton = new JButton("Brake");
+    private final JButton leftButton = new JButton("← Turn left ←");
+    private final JButton rightButton = new JButton("→ Turn right →");
+    private final JButton turboOnButton = new JButton("Saab Turbo on");
+    private final JButton turboOffButton = new JButton("Saab Turbo off");
 
-    JButton startButton = new JButton("Start all cars");
+    private final JButton startButton = new JButton("Start all cars");
     JButton stopButton = new JButton("Stop all cars");
 
-    JButton createVolvo = new JButton("Create a volvo");
-    JButton createSaab = new JButton("Create a Saab");
-    JButton removeCar = new JButton("Remove Volvo");
+    private final JButton createVolvo = new JButton("Create a volvo");
+    private final JButton createSaab = new JButton("Create a Saab");
+    private final JButton removeCar = new JButton("Remove Volvo");
 
     // Constructor
     public CarView(String framename, DrawPanel drawP) {//CarView depends on the controller - should not be
     //The drawPanel is now initialised in Application
         this.drawPanel = drawP;
         initComponents(framename);
-
-
     }
 
     public void SetListener(CarViewListener listener){

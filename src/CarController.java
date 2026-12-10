@@ -20,7 +20,7 @@ public class CarController implements CarViewListener{
     // private DrawPanel frame;
     // cars represents the collection of instances of Models of the MVC pattern
     private ArrayList<Car> cars = new ArrayList<>();
-    private CarUpdateListener listener ;
+    private CarUpdateListener listener ; //CarUpdateListener listens to the car, whenever action is performed, it updates the panel.
 
     public void startTimer() {
         this.timer.start();
@@ -35,7 +35,6 @@ public class CarController implements CarViewListener{
                 car.move();
                 car.CheckForWall();
             }
-
             listener.onCarsUpdated();
         }
     }
@@ -83,6 +82,7 @@ public class CarController implements CarViewListener{
         }
     }
 
+
     public void turnRight(){
         for (Car car : cars) {
             car.turnRight();
@@ -114,14 +114,14 @@ public class CarController implements CarViewListener{
 
     public void turboOn(){
         for(Car car : cars){
-            if (car.getClass() == Saab95.class)
+            if (car instanceof ITurbo)
                 ((Saab95)car).setTurboOn(); //Downcasting to Saab after checking if the car is Saab, then turning on/off turbo
         }
     }
 
     public void turboOff(){
         for(Car car : cars){
-            if (car.getClass() == Saab95.class)
+            if (car instanceof ITurbo)
                 ((Saab95)car).setTurboOff();
         }
     }

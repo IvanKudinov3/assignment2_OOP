@@ -109,16 +109,24 @@ public abstract class Car implements Movable {
     public void CheckForWall() {
         if (getPosition().getX() == 700 || getPosition().getX() > 700) {
             position.setLocation(699, position.getY());
+            stopEngine();
             DoUTurn();
+            startEngine();
         } else if (getPosition().getX() < 0) {
             position.setLocation(1, position.getY());
+            stopEngine();
             DoUTurn();
+            startEngine();
         } else if (getPosition().getY() == 500 || getPosition().getY() > 500 ) {
             position.setLocation(position.getX(), 499);
+            stopEngine();
             DoUTurn();
+            startEngine();
         } else if (getPosition().getY() < 0) {
             position.setLocation(position.getX(), 1);
+            stopEngine();
             DoUTurn();
+            startEngine();
         }
     }
 
