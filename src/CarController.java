@@ -34,8 +34,6 @@ public class CarController implements CarViewListener{
             for (Car car : cars) {
                 car.move();
                 car.CheckForWall();
-
-
             }
             updateListener.onCarsUpdated();
         }
